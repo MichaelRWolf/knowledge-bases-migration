@@ -86,10 +86,10 @@ Confluence Export URLs
 
 | Space Key                | Space Name                           | Confluence Export URL                                                      | Status |
 |--------------------------|--------------------------------------|----------------------------------------------------------------------------|--------|
-| LIV                      | Living                               | https://wolfenterprises.atlassian.net/wiki/spaces/LIV/settings/export      | Done   |
-| ALIGN                    | BLOOM                                | https://wolfenterprises.atlassian.net/wiki/spaces/ALIGN/settings/export    | Done   |
-| FIN                      | Finances                             | https://wolfenterprises.atlassian.net/wiki/spaces/FIN/settings/export      | 232356 |
-| IC                       | Impact Circle                        | https://wolfenterprises.atlassian.net/wiki/spaces/IC/settings/export       | WIP    |
+| LIV                      | Living                               | https://wolfenterprises.atlassian.net/wiki/spaces/LIV/settings/export      |        |
+| ALIGN                    | BLOOM                                | https://wolfenterprises.atlassian.net/wiki/spaces/ALIGN/settings/export    |        |
+| FIN                      | Finances                             | https://wolfenterprises.atlassian.net/wiki/spaces/FIN/settings/export      | Done   |
+| IC                       | Impact Circle                        | https://wolfenterprises.atlassian.net/wiki/spaces/IC/settings/export       |        |
 | LnD                      | Learning & Develoopment              | https://wolfenterprises.atlassian.net/wiki/spaces/LnD/settings/export      |        |
 | MOM                      | Mom                                  | https://wolfenterprises.atlassian.net/wiki/spaces/MOM/settings/export      |        |
 | WE                       | Wolf Enterprises                     | https://wolfenterprises.atlassian.net/wiki/spaces/WE/settings/export       |        |
@@ -109,8 +109,8 @@ Google Drive Imported URLs
 
 | Space Key                | Space Name                           | Google Drive URL                                                         |
 |--------------------------|--------------------------------------|--------------------------------------------------------------------------|
-| LIV                      | Living                               | https://drive.google.com/drive/folders/1mqqPMoQee0mCwGiis9FQl5CpGaKZEuLH |
-| ALIGN                    | BLOOM                                | https://drive.google.com/drive/folders/1z8V-hVyvt9zTqrLauRgFd9B_W2CSVxqR |
+| LIV                      | Living                               |                                                                          |
+| ALIGN                    | BLOOM                                |                                                                          |
 | FIN                      | Finances                             | https://drive.google.com/drive/folders/1ftip4KjBndhD1NksKfCT8xp7vSYF_99A |
 | IC                       | Impact Circle                        |                                                                          |
 | LnD                      | Learning & Develoopment              |                                                                          |
@@ -127,9 +127,6 @@ Google Drive Imported URLs
 | SEP                      | Software Engineer Program            |                                                                          |
 | DLC                      | Soul Leadership                      |                                                                          |
 |--------------------------|--------------------------------------|--------------------------------------------------------------------------|
-On
-
-
 
 ### SPACES to Consolidate
 
