@@ -84,49 +84,49 @@
 
 Confluence Export URLs
 
-| Space Key                | Space Name                           | Confluence Export URL                                                      | Status |
-|--------------------------|--------------------------------------|----------------------------------------------------------------------------|--------|
-| LIV                      | Living                               | https://wolfenterprises.atlassian.net/wiki/spaces/LIV/settings/export      |        |
-| ALIGN                    | BLOOM                                | https://wolfenterprises.atlassian.net/wiki/spaces/ALIGN/settings/export    |        |
-| FIN                      | Finances                             | https://wolfenterprises.atlassian.net/wiki/spaces/FIN/settings/export      | Done   |
-| IC                       | Impact Circle                        | https://wolfenterprises.atlassian.net/wiki/spaces/IC/settings/export       |        |
-| LnD                      | Learning & Develoopment              | https://wolfenterprises.atlassian.net/wiki/spaces/LnD/settings/export      |        |
-| MOM                      | Mom                                  | https://wolfenterprises.atlassian.net/wiki/spaces/MOM/settings/export      |        |
-| WE                       | Wolf Enterprises                     | https://wolfenterprises.atlassian.net/wiki/spaces/WE/settings/export       |        |
-|--------------------------|--------------------------------------|----------------------------------------------------------------------------|--------|
-| Michael's Personal Space | ____                                 | ____                                                                       |        |
-|--------------------------|--------------------------------------|----------------------------------------------------------------------------|--------|
-| Projects                 | BLOOM Projects                       | https://wolfenterprises.atlassian.net/wiki/spaces/Projects/settings/export |        |
-| COAC                     | Coaching                             | https://wolfenterprises.atlassian.net/wiki/spaces/COAC/settings/export     |        |
-| FIEG                     | Fidelity Investment & Eliassen Group | https://wolfenterprises.atlassian.net/wiki/spaces/FIEG/settings/export     |        |
-| HR                       | Hillrom                              | https://wolfenterprises.atlassian.net/wiki/spaces/HR/settings/export       |        |
-| RAD                      | Radtac                               | https://wolfenterprises.atlassian.net/wiki/spaces/RAD/settings/export      |        |
-| SEP                      | Software Engineer Program            | https://wolfenterprises.atlassian.net/wiki/spaces/SEP/settings/export      |        |
-| DLC                      | Soul Leadership                      | https://wolfenterprises.atlassian.net/wiki/spaces/DLC/settings/export      |        |
-|--------------------------|--------------------------------------|----------------------------------------------------------------------------|--------|
+| Space Key  | Space Name                           | Confluence Export URL                                                        | Status |
+|------------|--------------------------------------|------------------------------------------------------------------------------|--------|
+| LIV        | Living                               | <https://wolfenterprises.atlassian.net/wiki/spaces/LIV/settings/export>      | D Z U  |
+| ALIGN      | BLOOM                                | <https://wolfenterprises.atlassian.net/wiki/spaces/ALIGN/settings/export>    | D Z U  |
+| FIN        | Finances                             | <https://wolfenterprises.atlassian.net/wiki/spaces/FIN/settings/export>      | D Z U  |
+| IC         | Impact Circle                        | <https://wolfenterprises.atlassian.net/wiki/spaces/IC/settings/export>       | D Z U  |
+| LnD        | Learning & Develoopment              | <https://wolfenterprises.atlassian.net/wiki/spaces/LnD/settings/export>      | D Z U  |
+| MOM        | Mom                                  | <https://wolfenterprises.atlassian.net/wiki/spaces/MOM/settings/export>      | D Z U  |
+| WE         | Wolf Enterprises                     | <https://wolfenterprises.atlassian.net/wiki/spaces/WE/settings/export>       | D Z U  |
+|------------|--------------------------------------|------------------------------------------------------------------------------|--------|
+| ~651898979 | Michael's Personal Space             |                                                                              |        |
+|------------|--------------------------------------|------------------------------------------------------------------------------|--------|
+| Projects   | BLOOM Projects                       | <https://wolfenterprises.atlassian.net/wiki/spaces/Projects/settings/export> | D Z U  |
+| COAC       | Coaching                             | <https://wolfenterprises.atlassian.net/wiki/spaces/COAC/settings/export>     | D Z U  |
+| FIEG       | Fidelity Investment & Eliassen Group | <https://wolfenterprises.atlassian.net/wiki/spaces/FIEG/settings/export>     | D Z U  |
+| HR         | Hillrom                              | <https://wolfenterprises.atlassian.net/wiki/spaces/HR/settings/export>       | D Z U  |
+| RAD        | Radtac                               | <https://wolfenterprises.atlassian.net/wiki/spaces/RAD/settings/export>      | D Z U  |
+| SEP        | Software Engineer Program            | <https://wolfenterprises.atlassian.net/wiki/spaces/SEP/settings/export>      | D Z U  |
+| DLC        | Soul Leadership                      | <https://wolfenterprises.atlassian.net/wiki/spaces/DLC/settings/export>      | - - -  |
+|------------|--------------------------------------|------------------------------------------------------------------------------|--------|
 
 Google Drive Imported URLs
 
-| Space Key                | Space Name                           | Google Drive URL                                                         |
-|--------------------------|--------------------------------------|--------------------------------------------------------------------------|
-| LIV                      | Living                               |                                                                          |
-| ALIGN                    | BLOOM                                |                                                                          |
-| FIN                      | Finances                             | https://drive.google.com/drive/folders/1ftip4KjBndhD1NksKfCT8xp7vSYF_99A |
-| IC                       | Impact Circle                        |                                                                          |
-| LnD                      | Learning & Develoopment              |                                                                          |
-| MOM                      | Mom                                  |                                                                          |
-| WE                       | Wolf Enterprises                     |                                                                          |
-|--------------------------|--------------------------------------|--------------------------------------------------------------------------|
-| Michael's Personal Space | ____                                 |                                                                          |
-|--------------------------|--------------------------------------|--------------------------------------------------------------------------|
-| Projects                 | BLOOM Projects                       |                                                                          |
-| COAC                     | Coaching                             |                                                                          |
-| FIEG                     | Fidelity Investment & Eliassen Group |                                                                          |
-| HR                       | Hillrom                              |                                                                          |
-| RAD                      | Radtac                               |                                                                          |
-| SEP                      | Software Engineer Program            |                                                                          |
-| DLC                      | Soul Leadership                      |                                                                          |
-|--------------------------|--------------------------------------|--------------------------------------------------------------------------|
+| Space Key  | Space Name                           | Google Drive URL                                                           |
+|------------|--------------------------------------|----------------------------------------------------------------------------|
+| LIV        | Living                               | <https://drive.google.com/drive/folders/1MBx3Y0X2PxEd0gIMSXG2NtQoaNuvrMUK> |
+| ALIGN      | BLOOM                                | <https://drive.google.com/drive/folders/1vfvcgNoLXta0i6LVgLl_ouJnhrsF6rQc> |
+| FIN        | Finances                             | <https://drive.google.com/drive/folders/1ftip4KjBndhD1NksKfCT8xp7vSYF_99A> |
+| IC         | Impact Circle                        | <https://drive.google.com/drive/folders/1_SJJoxxfxgn6HMkOIz110G9N3E_zXqnE> |
+| LnD        | Learning & Develoopment              | <https://drive.google.com/drive/folders/1dtS5TLK-qUAN06qD86LTzJxjSKzXlkuC> |
+| MOM        | Mom                                  | <https://drive.google.com/drive/folders/1v3f-9enJ8BkTqJkZdlqX-TVtEksQxtFq> |
+| WE         | Wolf Enterprises                     | <https://drive.google.com/drive/folders/1R1N2kOw8c39BDqnFO2tENr62iynre7dH> |
+|------------|--------------------------------------|----------------------------------------------------------------------------|
+| ~651898979 | Michael's Personal Space             | <https://drive.google.com/drive/folders/1uIjsnLbUDhC6TbXvoI6O41mx-RFYM0bx> |
+|------------|--------------------------------------|----------------------------------------------------------------------------|
+| Projects   | BLOOM Projects                       | <https://drive.google.com/drive/folders/1yHpuT3_HtMJkEiOO6C9jDnE-WDOuInlR> |
+| COAC       | Coaching                             | <https://drive.google.com/drive/folders/1e2E_S_369fqEFTiCeUr0-KNu3-wrHbfb> |
+| FIEG       | Fidelity Investment & Eliassen Group | <https://drive.google.com/drive/folders/1Q6pokPI9x8WFdPoyNzmV3XNTQoSWZM-l> |
+| HR         | Hillrom                              | <https://drive.google.com/drive/folders/1pU2ZjavcFPy6SJemjYD6IJCCeUr6dNQh> |
+| RAD        | Radtac                               | <https://drive.google.com/drive/folders/1_o0otb3k9UuSKotJ9osrCghL4LbkZQJc> |
+| SEP        | Software Engineer Program            | <https://drive.google.com/drive/folders/16WE1hUh0RZs3OEJ8f6i6Vq6UUjbcC-SR> |
+| DLC        | Soul Leadership                      | Empty Space                                                                |
+|------------|--------------------------------------|----------------------------------------------------------------------------|
 
 ### SPACES to Consolidate
 
